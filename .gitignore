@@ -1,5 +1,6 @@
 # Environment variables - DO NOT COMMIT
 .env
+.cache
 .claude
 
 # Python cache
